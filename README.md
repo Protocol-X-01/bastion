@@ -1,5 +1,7 @@
 # BASTION — Ransomware Shield
 
+![BASTION hero](assets/bastion-hero.svg)
+
 **BASTION** is a layered ransomware-defense project: a full architecture blueprint plus a deployable detection pack, audit tooling, and response playbooks — designed to stop both encryption ("paralysis") and theft ("exfiltration"), and to recover in hours.
 
 Built entirely from public threat intel (CISA advisories, MITRE ATT&CK, published malware analysis, exploited-CVE history). **No live malware is collected, stored, or run** — detections target behavior, not samples.
