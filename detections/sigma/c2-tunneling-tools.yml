@@ -1,0 +1,31 @@
+title: Command and Control — Known Tunneling / Proxy Tools
+id: 8f2a6c1e-4b7d-4e2a-9c11-101010101010
+status: test
+description: Detects execution of known C2 tunneling and proxy tools observed in ransomware intrusions (MITRE T1071). These tools create encrypted tunnels to bypass network restrictions — unexpected use on workstations/servers is a strong C2 indicator.
+references:
+    - https://attack.mitre.org/techniques/T1071/
+author: BASTION
+date: 2026-12-19
+tags:
+    - attack.command_and_control
+    - attack.t1071
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|contains:
+            - '\\chisel.exe'
+            - '\\cloudflared.exe'
+            - '\
+grok.exe'
+            - '\\plink.exe'
+            - '\\ligolo.exe'
+            - '\\stowaway.exe'
+            - '\\socat.exe'
+            - '\\Proxychains.exe'
+    condition: selection
+level: high
+falsepositives:
+    - Approved remote-access or development tunneling — allowlist by signer, source host, and destination.
+    - Some IT teams use Cloudflared/ngrok for legitimate expose-localhost workflows.
