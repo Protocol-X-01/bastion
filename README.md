@@ -2,6 +2,10 @@
 
 ![Rampart](assets/rampart-hero.jpg)
 
+![A wall raises the alarm when the canary file is touched.](assets/rampart-wall.jpg)
+
+The wall is the company. A touch on the canary file raises the alarm before encryption or theft gets through. Touching `BASTION-CANARY-DO-NOT-ENCRYPT.txt` is that trip. Other planted values belong to the edge and the locked record. Ordinary files are not part of the field.
+
 **Rampart** is the public name of this work. It was published as BASTION. The repository, detection-rule identifiers, and the canary filename `BASTION-CANARY-DO-NOT-ENCRYPT.txt` are unchanged.
 
 **Rampart** is a layered ransomware-defense project: a full architecture blueprint plus a deployable detection pack, audit tooling, and response playbooks — designed to stop both encryption ("paralysis") and theft ("exfiltration"), and to recover in hours.
